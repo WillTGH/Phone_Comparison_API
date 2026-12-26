@@ -1,5 +1,7 @@
 {
   "python.terminal.useEnvFile": true,
-  "python-envs.defaultEnvManager": "ms-python.python:conda",
-  "python-envs.defaultPackageManager": "ms-python.python:conda"
+  "python.defaultInterpreterPath": "/home/murasaki/miniconda3/envs/fastapienv/bin/python",
+  "python.analysis.extraPaths": [
+    "/home/murasaki/miniconda3/envs/fastapienv/lib/python3.14/site-packages"
+  ]
 }
